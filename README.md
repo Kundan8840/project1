@@ -2,5 +2,5 @@
 this my second project 
 # change again
 revison
-#apply short key
+# apply short key
 .git push
